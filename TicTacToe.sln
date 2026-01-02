@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TicTacToe", "TicTacToe\TicTacToe.vcxproj", "{CAAEB645-2DE0-4BE4-BFE7-6483D2F7609B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CAAEB645-2DE0-4BE4-BFE7-6483D2F7609B}.Debug|x64.ActiveCfg = Debug|x64
+		{CAAEB645-2DE0-4BE4-BFE7-6483D2F7609B}.Debug|x64.Build.0 = Debug|x64
+		{CAAEB645-2DE0-4BE4-BFE7-6483D2F7609B}.Release|x64.ActiveCfg = Release|x64
+		{CAAEB645-2DE0-4BE4-BFE7-6483D2F7609B}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E8AC73FD-CFCD-4C9F-8543-01B856A02107}
+	EndGlobalSection
+EndGlobal
